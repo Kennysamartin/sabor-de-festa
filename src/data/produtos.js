@@ -203,6 +203,8 @@ export const produtos = [
     tamanho: '2 × aprox. 130g + 350 ml',
     preco: 39,
     sabores: SABORES,
+    imagem: '/img/produtos/combo-dupla.webp',
+    alt: 'Duas fatias de bolo gelado de chocolate com recheio cremoso, cada uma num prato com garfo',
     tom: 'dourado',
   },
 

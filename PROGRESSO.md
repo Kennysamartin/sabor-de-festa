@@ -37,13 +37,14 @@ Revisar preços de combos, encomendas e bebidas.
 - Preços dos pudins: Pudim de leite 12; Pudim com farofa crocante (paçoca) 14
 - "Sobre nós" com o texto real do usuário; a frase "Confeitaria artesanal com frescor e sofisticação" virou destaque (`.sobre__destaque`, itálico rosa escuro)
 - Corrigido: no celular (<640px) nome e descrição dos cards cortavam em 2 linhas com "…"; agora aparecem inteiros, a foto estica junto com o texto (mín. 170px) e o nome tem line-height 1.25 (`cardapio.css`). No computador nada mudou
+- Dupla + refrigerante: foto `combo-dupla.webp` (duas fatias de chocolate em pratos, recortada em 4:5 de 704×1521; original `assets-originais/fotos/combo-dupla.jpeg`). A foto não mostra refrigerante
 - Primeiro item do cardápio renomeado: "Bolo gelado tradicional" → "Bolo gelado de coco" → "Coco" (id `tradicional` e foto `bolo-gelado-tradicional.webp` mantidos)
 
 ## Em andamento / pendências
 - `src/data/produtos.js`: combos, encomendas e bebidas com preços de exemplo
 - `src/config.js`: dados reais (WhatsApp (11) 93618-8214 → `5511936188214`; Instagram `sabordefestaa__`)
 - `public/img/hero.webp` (selo do banner): foto Gemini do bolo de chocolate com colherada, 864×1152 (original `assets-originais/fotos/hero-selo-gemini.jpeg`). Resolvido o problema de resolução e origem da `images.jpg`
-- Dupla + refrigerante e encomendas para festa sem foto (mostram a logo apagada); cards com seletor de sabor são mais altos que os outros da mesma aba
+- Encomendas para festa sem foto (mostram a logo apagada); cards com seletor de sabor são mais altos que os outros da mesma aba
 - `index.html`: logo tem erro "Sabor de **de** Festa"
 - Duplicados para apagar: `.claude/skills/remover-fundo/{CLAUDE.md,PROGRESSO.md,salvar.md}` e `.claude/skills/prompt-sabor-de-festa.md`
 - Git: repositório público https://github.com/Kennysamartin/sabor-de-festa (branch main). Publicação: `.github/workflows/deploy.yml` (GitHub Pages, a cada push na main) → no ar em https://kennysamartin.github.io/sabor-de-festa/ (testado 09/12: sem 404 nem erros)
