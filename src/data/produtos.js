@@ -154,7 +154,7 @@ export const produtos = [
     nome: 'Pudim de leite',
     descricao: 'Pudim de leite condensado lisinho, com bastante calda de caramelo.',
     tamanho: 'Aprox. 130g',
-    preco: 0, // TODO: preço
+    preco: 12,
     imagem: '/img/produtos/pudim-de-leite.webp',
     alt: 'Pudim de leite com furo no meio e calda de caramelo num prato branco',
     tom: 'dourado',
@@ -165,7 +165,7 @@ export const produtos = [
     nome: 'Pudim com farofa crocante',
     descricao: 'Pudim de leite com calda de caramelo e farofa crocante por cima.',
     tamanho: 'Aprox. 130g',
-    preco: 0, // TODO: preço
+    preco: 14,
     imagem: '/img/produtos/pudim-com-farofa.webp',
     alt: 'Pudim com farofa crocante por cima e calda de caramelo num prato branco',
     tom: 'dourado',

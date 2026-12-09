@@ -6,7 +6,7 @@
 Site completo e testado, agora com as fotos reais dos 12 produtos (bolos gelados e pudins) e a foto de destaque no "Sobre nós". Falta conteúdo real: preços dos produtos novos, número do WhatsApp, Instagram e texto do "Sobre nós".
 
 ## Próximo passo
-Definir os preços dos 2 pudins (`// TODO: preço` em `src/data/produtos.js`, hoje "R$ 0,00" e podem ir para o carrinho); depois trocar o Instagram real em `src/config.js` (WhatsApp já é o real).
+Trocar o Instagram real em `src/config.js`; revisar preços de combos, encomendas e bebidas; texto do "Sobre nós".
 
 ## Feito
 - Briefing do site criado em prompt-sabor-de-festa.md
@@ -34,16 +34,17 @@ Definir os preços dos 2 pudins (`// TODO: preço` em `src/data/produtos.js`, ho
 - "Doce de leite com ameixa" renomeado para "Olho de sogra" (id e foto mantidos)
 - "Floresta negra" renomeado para "Fatia perfeita Floresta Negra" (id e foto mantidos)
 - "Nozes com doce de leite" renomeado para "Camafeu de nozes" (id e foto mantidos)
+- Preços dos pudins: Pudim de leite 12; Pudim com farofa crocante (paçoca) 14
 - Primeiro item do cardápio renomeado: "Bolo gelado tradicional" → "Bolo gelado de coco" → "Coco" (id `tradicional` e foto `bolo-gelado-tradicional.webp` mantidos)
 
 ## Em andamento / pendências
-- `src/data/produtos.js`: pudins com preço `0` (`// TODO: preço`); combos, encomendas e bebidas com preços de exemplo
+- `src/data/produtos.js`: combos, encomendas e bebidas com preços de exemplo
 - `src/config.js`: Instagram ainda de exemplo (WhatsApp real: (11) 93618-8214 → `5511936188214`)
 - `public/img/hero.webp` (selo do banner): foto Gemini do bolo de chocolate com colherada, 864×1152 (original `assets-originais/fotos/hero-selo-gemini.jpeg`). Resolvido o problema de resolução e origem da `images.jpg`
 - Dupla + refrigerante e encomendas para festa sem foto (mostram a logo apagada); cards com seletor de sabor são mais altos que os outros da mesma aba
 - `index.html`: texto do "Sobre nós" é provisório; logo tem erro "Sabor de **de** Festa"
 - Duplicados para apagar: `.claude/skills/remover-fundo/{CLAUDE.md,PROGRESSO.md,salvar.md}` e `.claude/skills/prompt-sabor-de-festa.md`
-- Git: repositório público https://github.com/Kennysamartin/sabor-de-festa (branch main). Publicação: `.github/workflows/deploy.yml` (GitHub Pages, a cada push na main) → https://kennysamartin.github.io/sabor-de-festa/
+- Git: repositório público https://github.com/Kennysamartin/sabor-de-festa (branch main). Publicação: `.github/workflows/deploy.yml` (GitHub Pages, a cada push na main) → no ar em https://kennysamartin.github.io/sabor-de-festa/ (testado 09/12: sem 404 nem erros)
 
 ## Bugs conhecidos
 - Nenhum no site. No PC do usuário o Windows está com "reduzir animações" ligado: ele não vê as animações (comportamento correto). Atenção: o servidor de dev do Vite às vezes não percebe uma edição (aconteceu em `cardapio.css`); se algo parecer antigo, salve o arquivo de novo ou reinicie o `npm run dev`
