@@ -43,7 +43,7 @@ Definir os preços dos 2 pudins (`// TODO: preço` em `src/data/produtos.js`, ho
 - Dupla + refrigerante e encomendas para festa sem foto (mostram a logo apagada); cards com seletor de sabor são mais altos que os outros da mesma aba
 - `index.html`: texto do "Sobre nós" é provisório; logo tem erro "Sabor de **de** Festa"
 - Duplicados para apagar: `.claude/skills/remover-fundo/{CLAUDE.md,PROGRESSO.md,salvar.md}` e `.claude/skills/prompt-sabor-de-festa.md`
-- Projeto ainda sem git
+- Git: repositório público https://github.com/Kennysamartin/sabor-de-festa (branch main). Publicação: `.github/workflows/deploy.yml` (GitHub Pages, a cada push na main) → https://kennysamartin.github.io/sabor-de-festa/
 
 ## Bugs conhecidos
 - Nenhum no site. No PC do usuário o Windows está com "reduzir animações" ligado: ele não vê as animações (comportamento correto). Atenção: o servidor de dev do Vite às vezes não percebe uma edição (aconteceu em `cardapio.css`); se algo parecer antigo, salve o arquivo de novo ou reinicie o `npm run dev`
