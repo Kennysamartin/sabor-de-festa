@@ -9,6 +9,8 @@
 //   etiqueta   opcional: 'Mais vendido' | 'Novo' | 'Encomenda'
 //   sabores    opcional: lista de sabores para o cliente escolher
 //   tom        cor de fundo quando não há foto: 'rosa' | 'azul' | 'dourado'
+//   semEstoque opcional: true mostra "Sem estoque" e bloqueia o botão Adicionar
+//              (apague a linha quando o produto voltar)
 //
 // Dica: descrições com até ~90 caracteres cabem inteiras no card.
 
@@ -157,6 +159,7 @@ export const produtos = [
     preco: 12,
     imagem: '/img/produtos/pudim-de-leite.webp',
     alt: 'Pudim de leite com furo no meio e calda de caramelo num prato branco',
+    semEstoque: true,
     tom: 'dourado',
   },
   {
@@ -168,6 +171,7 @@ export const produtos = [
     preco: 14,
     imagem: '/img/produtos/pudim-com-farofa.webp',
     alt: 'Pudim com farofa crocante por cima e calda de caramelo num prato branco',
+    semEstoque: true,
     tom: 'dourado',
   },
 
@@ -178,7 +182,7 @@ export const produtos = [
     nome: 'Combo 3 sabores',
     descricao: 'Três bolos gelados. Diga os sabores de cada um nas observações do pedido.',
     tamanho: '3 × aprox. 130g',
-    preco: 50,
+    preco: 42,
     etiqueta: 'Mais vendido',
     imagem: '/img/produtos/combos.webp',
     alt: 'Vários bolos e pudins da Sabor de Festa arrumados sobre uma bancada de mármore',
@@ -190,7 +194,7 @@ export const produtos = [
     nome: 'Combo família',
     descricao: 'Seis bolos gelados sortidos, bom para dividir no fim de semana.',
     tamanho: '6 × aprox. 130g',
-    preco: 96,
+    preco: 81,
     imagem: '/img/produtos/combos.webp',
     alt: 'Vários bolos e pudins da Sabor de Festa arrumados sobre uma bancada de mármore',
     tom: 'azul',
@@ -201,7 +205,7 @@ export const produtos = [
     nome: 'Dupla + refrigerante',
     descricao: 'Dois bolos gelados do mesmo sabor e um refrigerante lata.',
     tamanho: '2 × aprox. 130g + 350 ml',
-    preco: 39,
+    preco: 33,
     sabores: SABORES,
     imagem: '/img/produtos/combo-dupla.webp',
     alt: 'Duas fatias de bolo gelado de chocolate com recheio cremoso, cada uma num prato com garfo',
@@ -219,6 +223,7 @@ export const produtos = [
     etiqueta: 'Encomenda',
     sabores: SABORES,
     tom: 'rosa',
+    semEstoque: true,
   },
   {
     id: 'meio-cento',
@@ -230,6 +235,7 @@ export const produtos = [
     etiqueta: 'Encomenda',
     sabores: SABORES,
     tom: 'azul',
+    semEstoque: true,
   },
 
   // ---------- Bebidas ----------

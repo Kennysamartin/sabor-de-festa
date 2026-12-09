@@ -48,9 +48,11 @@ function card(p, i, prioritaria) {
     : ''
 
   return `
-  <article class="card" data-id="${p.id}">
+  <article class="card${p.semEstoque ? ' card--sem-estoque' : ''}" data-id="${p.id}">
     <div class="card__principal">
-      <div class="card__foto card__foto--${p.tom ?? 'rosa'}${p.imagem ? ' card__foto--com-imagem' : ''}">${foto}</div>
+      <div class="card__foto card__foto--${p.tom ?? 'rosa'}${p.imagem ? ' card__foto--com-imagem' : ''}">${foto}${
+        p.semEstoque ? '<span class="selo-estoque">Sem estoque</span>' : ''
+      }</div>
       <div class="card__info">
         <div class="card__cabeca">
           <h3 class="card__nome">${p.nome}</h3>
@@ -63,12 +65,16 @@ function card(p, i, prioritaria) {
     </div>
     <div class="card__rodape">
       <div class="card__acao">
-        ${p.sabores ? `<span class="card__rotulo">Selecione um sabor</span>` : ''}
-        <button type="button" class="btn-add" data-adicionar="${p.id}">
+        ${p.sabores && !p.semEstoque ? `<span class="card__rotulo">Selecione um sabor</span>` : ''}
+        ${
+          p.semEstoque
+            ? `<button type="button" class="btn-add" disabled>Sem estoque</button>`
+            : `<button type="button" class="btn-add" data-adicionar="${p.id}">
           ${icone('Plus', 18)}<span>Adicionar</span>
-        </button>
+        </button>`
+        }
       </div>
-      ${sabores}
+      ${p.semEstoque ? '' : sabores}
     </div>
   </article>`
 }

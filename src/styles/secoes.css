@@ -134,6 +134,18 @@
 .rodape__alergenos p {
   max-width: 32ch;
 }
+/* itens com ícone e texto de mais de uma linha: o texto alinha depois do ícone */
+.rodape__seguranca li {
+  display: flex;
+  align-items: flex-start;
+  max-width: 34ch;
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+.rodape__seguranca .icone {
+  flex-shrink: 0;
+  margin-top: 0.1rem;
+}
 .rodape__copy {
   margin-top: 2.5rem;
   padding-top: 1.25rem;
@@ -146,7 +158,7 @@
     padding-bottom: 2rem;
   }
   .rodape__grade {
-    grid-template-columns: auto 1fr 1fr 1fr;
+    grid-template-columns: auto repeat(4, 1fr);
     gap: 3rem;
   }
 }

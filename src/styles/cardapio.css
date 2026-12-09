@@ -412,6 +412,49 @@
   }
 }
 
+/* ---------- Produto sem estoque (semEstoque: true em produtos.js) ----------
+   Continua no cardápio, mas apagado, com selo na foto e botão desativado. */
+.selo-estoque {
+  position: absolute;
+  bottom: 0.5rem;
+  left: 50%;
+  z-index: 1;
+  transform: translateX(-50%);
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  background: var(--cor-texto);
+  color: var(--cor-fundo);
+  font-size: 0.7rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.card--sem-estoque .card__img {
+  filter: grayscale(0.7);
+}
+.card--sem-estoque .card__foto.carregada .card__img {
+  opacity: 0.65;
+}
+.card--sem-estoque:hover {
+  transform: none;
+  border-color: var(--cor-borda);
+  box-shadow: var(--sombra-card);
+}
+.card--sem-estoque:hover .card__foto.carregada .card__img {
+  transform: none;
+}
+.card--sem-estoque .preco {
+  color: var(--cor-texto-suave);
+}
+.btn-add:disabled {
+  background: var(--cor-borda);
+  color: var(--cor-texto);
+  box-shadow: none;
+  cursor: not-allowed;
+}
+.btn-add:disabled:active {
+  transform: none;
+}
+
 /* ---------- Linha em ondinhas sob o título (a borda da logo) ----------
    Fica sempre visível; o botão "Ver cardápio" a desenha de novo ao chegar. */
 .titulo-onda {

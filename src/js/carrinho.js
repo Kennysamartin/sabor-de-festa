@@ -22,7 +22,8 @@ const el = {
 const contadores = document.querySelectorAll('[data-contador]')
 
 // itens: [{ chave, id, sabor, qtd }] — a chave junta produto + sabor
-let itens = ler(CHAVE_ITENS, []).filter((i) => produtos.some((p) => p.id === i.id))
+// (produtos removidos ou sem estoque saem do carrinho salvo)
+let itens = ler(CHAVE_ITENS, []).filter((i) => produtos.some((p) => p.id === i.id && !p.semEstoque))
 let ultimoFoco = null
 
 function ler(chave, padrao) {
@@ -48,6 +49,7 @@ const valorTotal = () => itens.reduce((s, i) => s + produtoDe(i.id).preco * i.qt
 // ---------- Ações ----------
 
 export function adicionar(id, sabor = null) {
+  if (produtoDe(id)?.semEstoque) return
   const chave = sabor ? `${id}::${sabor}` : id
   const item = itens.find((i) => i.chave === chave)
   if (item) item.qtd++

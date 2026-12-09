@@ -236,6 +236,18 @@
   border-top: 1px solid var(--cor-borda);
   background: var(--branco);
 }
+.carrinho__seguro {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  margin-top: 0.6rem;
+  font-size: 0.75rem;
+  color: var(--cor-texto-suave);
+}
+.carrinho__seguro .icone {
+  color: var(--cor-destaque);
+}
 .carrinho__total {
   display: flex;
   justify-content: space-between;

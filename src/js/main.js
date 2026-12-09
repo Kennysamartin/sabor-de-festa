@@ -12,7 +12,7 @@ import '../styles/carrinho.css'
 import '../styles/secoes.css'
 
 import Lenis from 'lenis'
-import { CIDADE, HORARIO, INSTAGRAM } from '../config.js'
+import { CIDADE, CNPJ, HORARIO, INSTAGRAM } from '../config.js'
 import { iniciarCardapio } from './cardapio.js'
 import { iniciarCarrinho, linkWhatsApp } from './carrinho.js'
 import { iniciarIrCardapio } from './ir-cardapio.js'
@@ -28,6 +28,7 @@ document.querySelectorAll('[data-instagram]').forEach((a) => (a.href = `https://
 document.querySelectorAll('[data-instagram-nome]').forEach((s) => (s.textContent = `@${INSTAGRAM}`))
 document.querySelectorAll('[data-horario]').forEach((s) => (s.textContent = HORARIO))
 document.querySelectorAll('[data-cidade]').forEach((s) => (s.textContent = CIDADE))
+document.querySelectorAll('[data-cnpj]').forEach((s) => (s.textContent = CNPJ))
 document.querySelectorAll('[data-ano]').forEach((s) => (s.textContent = new Date().getFullYear()))
 
 criarSelo()

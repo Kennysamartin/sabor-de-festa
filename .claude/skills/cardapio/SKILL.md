@@ -21,8 +21,10 @@ description: Adicionar, editar, remover ou mudar preço de produtos (bolos gelad
   etiqueta: 'Novo',               // opcional: 'Mais vendido' | 'Novo' | 'Encomenda'
   sabores: ['Coco', 'Brigadeiro'],// opcional: mostra "Selecione um sabor"
   tom: 'dourado',                 // fundo sem foto: 'rosa' | 'azul' | 'dourado'
+  semEstoque: true,               // opcional: selo "Sem estoque", foto apagada, botão bloqueado
 }
 ```
+Para o produto voltar ao estoque, apague a linha `semEstoque: true`.
 Sem `imagem`, o card mostra a logo apagadinha sobre a cor do `tom`.
 
 ## Fotos
