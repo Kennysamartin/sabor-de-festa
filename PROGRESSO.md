@@ -54,7 +54,7 @@ Revisar preços de combos, encomendas e bebidas.
 - Ao editar arquivos pelo PowerShell 5.1, use `-Encoding utf8` na leitura também (sem isso ele lê UTF-8 como ANSI e estraga os acentos)
 
 ## Decisões tomadas
-- Stack: Vite + HTML/CSS/JS puro, animações com Motion
+- Stack: Vite + HTML/CSS/JS puro, animações com Motion. GSAP 3.15.1 instalado a pedido do usuário (09/12), ainda sem uso no código
 - Pedido finalizado pelo WhatsApp com mensagem pronta
 - Topo inspirado na Pedaço do Céu; cardápio, fontes e cards inspirados na Drilicious
 - Paleta tirada da logo; primária `#c94456` (rosa escurecido, AA com branco); `#e96877` só decorativo
