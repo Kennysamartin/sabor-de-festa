@@ -1,0 +1,157 @@
+/* Fundo do banner: foto da confeitaria (public/img/hero-fundo.webp) com um véu creme
+   por cima. O véu é forte onde fica o texto (contraste AA do marrom e do rosa) e
+   mais leve onde a foto pode aparecer. No celular o texto vem em cima, o selo embaixo. */
+.hero {
+  --veu-forte: color-mix(in srgb, var(--cor-fundo) 90%, transparent);
+  --veu-medio: color-mix(in srgb, var(--cor-fundo) 80%, transparent);
+  --veu-leve: color-mix(in srgb, var(--cor-fundo) 45%, transparent);
+  padding: calc(var(--altura-topo) + 2rem) 0 4rem;
+  background:
+    linear-gradient(180deg, var(--veu-forte) 0%, var(--veu-forte) 55%, var(--veu-medio) 72%, var(--veu-leve) 100%),
+    url('/img/hero-fundo.webp') center / cover no-repeat,
+    var(--cor-fundo);
+  overflow: clip;
+  overflow-clip-margin: 20px; /* deixa as ondinhas aparecerem */
+}
+
+/* As ondinhas do fim do banner: com foto no fundo, em vez de semicírculos da cor
+   do banner pendurados para baixo, semicírculos creme sobem e recortam a foto. */
+.hero.ondas::after {
+  bottom: 0;
+  background: radial-gradient(circle at 50% 100%, var(--cor-fundo) 14px, transparent 14.5px) 0 0 / 30px 16px
+    repeat-x;
+}
+
+.hero__grade {
+  display: grid;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.hero__marca {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+.hero__marca img {
+  width: 76px;
+  height: 76px;
+}
+.hero__marca p {
+  font-family: var(--fonte-marca);
+  font-size: 1.05rem;
+  line-height: 1.4;
+  color: var(--cor-primaria-escura); /* rosa escuro: mantém contraste AA sobre a foto do fundo */
+  max-width: 18ch;
+}
+
+.hero h1 {
+  margin-top: 1.25rem;
+  font-size: clamp(2.6rem, 9vw, 4.4rem);
+  font-weight: 600;
+  line-height: 1.02;
+  letter-spacing: -0.01em;
+  max-width: 13ch;
+}
+
+.hero__lead {
+  margin-top: 1.25rem;
+  font-size: 1.075rem;
+  max-width: 46ch;
+}
+
+.hero__botoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.75rem;
+}
+@media (max-width: 479px) {
+  .hero__botoes .btn {
+    flex: 1 1 100%;
+  }
+}
+
+.hero__selos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1.75rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.hero__selos li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 0.85rem;
+  border: 1.5px dashed var(--cor-destaque);
+  border-radius: 999px;
+  background: var(--cor-fundo);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.hero__selos .icone {
+  color: var(--cor-primaria);
+}
+
+/* ---------- Foto no selo recortado da logo ----------
+   A foto é cortada com a mesma borda em ondinhas da logo
+   (clip-path gerado em js/selo.js), com o anel dourado e o
+   pontilhado por trás. */
+.hero__foto {
+  margin: 0;
+  justify-self: center;
+  width: min(100%, 520px);
+}
+.selo {
+  position: relative;
+  aspect-ratio: 1;
+  filter: drop-shadow(0 18px 30px rgb(113 68 46 / 0.22));
+}
+.selo::before {
+  /* anel dourado */
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--cor-destaque);
+  clip-path: url(#selo-recorte);
+}
+.selo img {
+  position: absolute;
+  inset: 3.2%;
+  width: 93.6%;
+  height: 93.6%;
+  object-fit: cover;
+  clip-path: url(#selo-recorte);
+}
+.selo::after {
+  /* pontilhado interno, como na logo */
+  content: '';
+  position: absolute;
+  inset: 8%;
+  border-radius: 50%;
+  border: 3px dotted rgb(253 251 242 / 0.85);
+  pointer-events: none;
+}
+
+@media (min-width: 880px) {
+  .hero {
+    padding: calc(var(--altura-topo) + 3.5rem) 0 6rem;
+    background:
+      linear-gradient(
+        90deg,
+        var(--veu-forte) 0%,
+        var(--veu-forte) 45%,
+        var(--veu-medio) 58%,
+        var(--veu-leve) 80%,
+        color-mix(in srgb, var(--cor-fundo) 25%, transparent) 100%
+      ),
+      url('/img/hero-fundo.webp') center / cover no-repeat,
+      var(--cor-fundo);
+  }
+  .hero__grade {
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 3rem;
+  }
+}

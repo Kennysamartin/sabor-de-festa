@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sabor de Festa | Bolos gelados</title>
+    <meta
+      name="description"
+      content="Bolos gelados embrulhados no papel alumínio, com gosto de festa de infância. Monte seu pedido online e envie pelo WhatsApp."
+    />
+    <meta name="theme-color" content="#fdfbf2" />
+    <link rel="icon" type="image/png" href="/logo.png" />
+    <script>
+      document.documentElement.classList.add('js')
+    </script>
+  </head>
+  <body>
+    <a class="pular" href="#cardapio">Pular para o cardápio</a>
+
+    <!-- ============ HEADER ============ -->
+    <header class="topo" id="topo">
+      <div class="container topo__barra">
+        <a class="topo__marca" href="#inicio" aria-label="Sabor de Festa, voltar ao início">
+          <img src="/logo.png" alt="" width="66" height="66" />
+        </a>
+
+        <nav class="topo__nav" id="menu" aria-label="Principal">
+          <a href="#cardapio">Cardápio</a>
+          <a href="#como-funciona">Como funciona</a>
+          <a href="#sobre">Sobre nós</a>
+          <a class="btn btn--primario topo__whats-menu" data-whatsapp href="#" target="_blank" rel="noopener">
+            <span data-icone="MessageCircle"></span> Pedir no WhatsApp
+          </a>
+        </nav>
+
+        <div class="topo__acoes">
+          <a class="btn btn--primario topo__whats" data-whatsapp href="#" target="_blank" rel="noopener">
+            <span data-icone="MessageCircle"></span> Pedir no WhatsApp
+          </a>
+          <button class="topo__sacola" type="button" data-abrir-carrinho aria-label="Abrir carrinho">
+            <span data-icone="ShoppingBag"></span>
+            <span class="contador" data-contador hidden>0</span>
+          </button>
+          <button
+            class="topo__hamburguer"
+            type="button"
+            aria-label="Abrir menu"
+            aria-expanded="false"
+            aria-controls="menu"
+            data-hamburguer
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- ============ HERO ============ -->
+      <section class="hero ondas" id="inicio">
+        <div class="container hero__grade">
+          <div class="hero__texto">
+            <div class="hero__marca" data-seq>
+              <img src="/logo.png" alt="Sabor de Festa" width="96" height="96" />
+              <p>gelado, molhadinho e embrulhado no alumínio</p>
+            </div>
+            <h1 data-seq>Bolos gelados que têm gosto de festa</h1>
+            <p class="hero__lead" data-seq>
+              Escolha os sabores aqui no site, monte o seu pedido e envie direto para o nosso WhatsApp. A gente
+              confirma e combina a entrega ou a retirada.
+            </p>
+            <div class="hero__botoes" data-seq>
+              <a class="btn btn--primario btn--grande" href="#cardapio" data-ir-cardapio>Ver cardápio</a>
+              <a class="btn btn--contorno btn--grande" data-whatsapp href="#" target="_blank" rel="noopener">
+                <span data-icone="MessageCircle"></span> Pedir no WhatsApp
+              </a>
+            </div>
+            <ul class="hero__selos" data-seq>
+              <li><span data-icone="Smartphone"></span> Pedidos online</li>
+              <li><span data-icone="PartyPopper"></span> Encomendas para festas</li>
+              <li><span data-icone="Snowflake"></span> Feito na hora</li>
+            </ul>
+          </div>
+
+          <figure class="hero__foto">
+            <div class="selo">
+              <img src="/img/hero.webp" alt="Fatia de bolo de chocolate com recheio cremoso e granulado, com uma colher levando um pedaço" width="864" height="1152" />
+            </div>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ============ CARDÁPIO ============ -->
+      <section class="cardapio" id="cardapio" aria-labelledby="cardapio-titulo">
+        <div class="container">
+          <h2 tabindex="-1" id="cardapio-titulo">Cardápio</h2>
+          <svg class="titulo-onda" viewBox="0 0 124 12" aria-hidden="true" focusable="false"><path d="M2 7 Q 7 1 12 7 T 22 7 T 32 7 T 42 7 T 52 7 T 62 7 T 72 7 T 82 7 T 92 7 T 102 7 T 112 7 T 122 7" /></svg>
+          <p class="secao__sub">Toque em “Adicionar” e o bolo vai para o seu pedido.</p>
+
+          <div class="abas" role="tablist" aria-label="Categorias do cardápio" data-abas></div>
+          <div class="cardapio__grade" role="tabpanel" data-grade></div>
+        </div>
+      </section>
+
+      <!-- ============ COMO FUNCIONA ============ -->
+      <section class="como ondas ondas--rosa" id="como-funciona" aria-labelledby="como-titulo">
+        <div class="container">
+          <h2 id="como-titulo">Como funciona</h2>
+          <ol class="passos">
+            <li>
+              <span class="passos__num">1</span>
+              <h3>Escolha</h3>
+              <p>Navegue pelo cardápio e veja os sabores, os tamanhos e os preços.</p>
+            </li>
+            <li>
+              <span class="passos__num">2</span>
+              <h3>Monte o carrinho</h3>
+              <p>Adicione os bolos, ajuste as quantidades e diga se é entrega ou retirada.</p>
+            </li>
+            <li>
+              <span class="passos__num">3</span>
+              <h3>Envie pelo WhatsApp</h3>
+              <p>O pedido chega pronto na nossa conversa. A gente confirma o horário e a forma de pagamento.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ============ SOBRE NÓS ============ -->
+      <section class="sobre" id="sobre" aria-labelledby="sobre-titulo">
+        <div class="container sobre__grade">
+          <figure class="sobre__foto">
+            <img
+              src="/img/produtos/bolo-chocolate-com-ninho-duo.webp"
+              alt="Duas fatias de bolo de chocolate com recheio de Ninho, em pratinhos sobre toalha de linho"
+              width="555"
+              height="1200"
+              loading="lazy"
+              decoding="async"
+            />
+          </figure>
+          <div>
+            <h2 id="sobre-titulo">Sobre nós</h2>
+            <!-- Troque estes parágrafos pela história da marca. -->
+            <p>
+              A Sabor de Festa nasceu da saudade daquele bolo gelado que aparecia no fim de toda festa de
+              aniversário, embrulhado no papel alumínio e disputado pelas crianças.
+            </p>
+            <p>
+              Fazemos cada bolo em pequenas quantidades, com massa fofinha, calda generosa e recheio cremoso,
+              para chegar até você bem gelado.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ RODAPÉ ============ -->
+    <footer class="rodape">
+      <div class="container rodape__grade">
+        <div class="rodape__marca">
+          <img src="/logo.png" alt="Sabor de Festa" width="88" height="88" loading="lazy" />
+        </div>
+        <div>
+          <h3>Contato</h3>
+          <ul>
+            <li><a data-whatsapp href="#" target="_blank" rel="noopener"><span data-icone="MessageCircle"></span> WhatsApp</a></li>
+            <li><a data-instagram href="#" target="_blank" rel="noopener"><span data-icone="AtSign"></span> <span data-instagram-nome></span></a></li>
+            <li><span data-icone="MapPin"></span> <span data-cidade></span></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Horário</h3>
+          <p><span data-icone="Clock"></span> <span data-horario></span></p>
+        </div>
+        <div class="rodape__alergenos">
+          <h3>Alérgenos</h3>
+          <p>Contém glúten e leite. Pode conter coco, amendoim e castanhas.</p>
+        </div>
+      </div>
+      <p class="rodape__copy container">© <span data-ano></span> Sabor de Festa</p>
+    </footer>
+
+    <!-- ============ CARRINHO ============ -->
+    <button class="fab" type="button" data-abrir-carrinho aria-label="Abrir carrinho">
+      <span data-icone="ShoppingBag"></span>
+      <span class="contador" data-contador hidden>0</span>
+    </button>
+
+    <div class="carrinho-fundo" data-fundo hidden></div>
+    <aside
+      class="carrinho"
+      id="carrinho"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="carrinho-titulo"
+      data-carrinho
+      hidden
+    >
+      <div class="carrinho__topo">
+        <h2 id="carrinho-titulo">Seu pedido</h2>
+        <button type="button" class="carrinho__fechar" data-fechar-carrinho aria-label="Fechar carrinho">
+          <span data-icone="X"></span>
+        </button>
+      </div>
+
+      <div class="carrinho__corpo">
+        <ul class="carrinho__itens" data-itens></ul>
+        <div class="carrinho__vazio" data-vazio>
+          <p>Seu pedido está vazio.</p>
+          <a class="btn btn--contorno" href="#cardapio" data-ir-cardapio>Ver cardápio</a>
+        </div>
+
+        <form class="carrinho__form" data-form>
+          <h3>Dados do pedido <small>(opcional)</small></h3>
+          <label>
+            Nome
+            <input name="nome" autocomplete="name" />
+          </label>
+          <fieldset>
+            <legend>Entrega ou retirada</legend>
+            <label class="opcao"><input type="radio" name="tipo" value="Entrega" /> Entrega</label>
+            <label class="opcao"><input type="radio" name="tipo" value="Retirada" /> Retirada</label>
+          </fieldset>
+          <label data-campo-endereco hidden>
+            Endereço
+            <input name="endereco" autocomplete="street-address" />
+          </label>
+          <label>
+            Observações
+            <textarea name="obs" rows="2" placeholder="Ex.: sabores do combo, horário, sem coco…"></textarea>
+          </label>
+        </form>
+      </div>
+
+      <div class="carrinho__rodape">
+        <div class="carrinho__total">
+          <span>Total</span>
+          <strong data-total>R$ 0,00</strong>
+        </div>
+        <button type="button" class="btn btn--primario btn--grande btn--largo" data-finalizar disabled>
+          <span data-icone="MessageCircle"></span> Finalizar pedido
+        </button>
+      </div>
+    </aside>
+
+    <div class="toast" role="status" aria-live="polite" data-toast hidden></div>
+
+    <script type="module" src="/src/js/main.js"></script>
+  </body>
+</html>

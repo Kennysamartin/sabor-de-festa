@@ -1,0 +1,259 @@
+/* ==========================================================
+   Paleta extraída da logo (public/logo.png)
+   Contraste conferido (WCAG AA):
+     texto #71442e sobre fundo #fdfbf2 ......... 7,9 : 1
+     texto branco sobre primária #c94456 ....... 4,7 : 1
+     texto #71442e sobre secundária #a2d3d7 .... 5,0 : 1
+   O rosa original da logo (#e96877) só aparece em detalhes
+   decorativos: com texto branco ele não passa no AA.
+   ========================================================== */
+:root {
+  --cor-primaria: #c94456;
+  --cor-secundaria: #a2d3d7;
+  --cor-destaque: #d7ad6d;
+  --cor-fundo: #fdfbf2;
+  --cor-texto: #71442e;
+
+  /* variações derivadas da mesma paleta */
+  --cor-primaria-escura: #ab3546;
+  --cor-rosa-logo: #e96877;
+  --cor-rosa-claro: #fbe3df;
+  --cor-azul-claro: #dff1f2;
+  --cor-dourado-claro: #f6ead3;
+  --cor-texto-suave: #8a6450; /* 5,0 : 1 sobre o fundo */
+  --cor-borda: #ecdcc0;
+  --branco: #fff;
+
+  --fonte-titulo: 'EB Garamond', Georgia, serif;
+  --fonte-texto: 'Montserrat Variable', system-ui, sans-serif;
+  --fonte-marca: 'Pacifico', cursive;
+
+  --raio-card: 1rem; /* 16px, igual ao card da Drilicious */
+  --sombra-card: 0 1px 2px 0 rgb(113 68 46 / 0.06);
+  --sombra-card-hover: 0 10px 15px -3px rgb(113 68 46 / 0.12), 0 4px 6px -4px rgb(113 68 46 / 0.1);
+  --sombra-foto: 0 14px 44px rgb(113 68 46 / 0.18);
+
+  --altura-topo: 80px;
+  --mola: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-padding-top: calc(var(--altura-topo) + 16px);
+}
+
+body {
+  margin: 0;
+  background: var(--cor-fundo);
+  color: var(--cor-texto);
+  font-family: var(--fonte-texto);
+  font-size: 1rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-family: var(--fonte-titulo);
+  font-weight: 600;
+  line-height: 1.1;
+  color: var(--cor-texto);
+  text-wrap: balance;
+}
+
+h2 {
+  font-size: clamp(2.1rem, 5vw, 2.9rem);
+}
+
+p {
+  margin: 0;
+  text-wrap: pretty;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 3px solid var(--cor-primaria);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.container {
+  width: min(1160px, 100% - 2.5rem);
+  margin-inline: auto;
+}
+
+.secao__sub {
+  margin-top: 0.5rem;
+  color: var(--cor-texto-suave);
+  max-width: 60ch;
+}
+
+.pular {
+  position: absolute;
+  left: 1rem;
+  top: -100px;
+  z-index: 100;
+  padding: 0.6rem 1rem;
+  background: var(--cor-texto);
+  color: var(--cor-fundo);
+  border-radius: 999px;
+}
+.pular:focus {
+  top: 1rem;
+}
+
+.icone {
+  display: inline-block;
+  flex-shrink: 0;
+  vertical-align: -0.15em;
+}
+
+/* ---------- Botões (pílula, como na Pedaço do Céu) ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  padding: 0.7rem 1.3rem;
+  border: 2px solid transparent;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  transition:
+    background-color 0.2s,
+    color 0.2s,
+    border-color 0.2s,
+    transform 0.15s;
+}
+.btn:active {
+  transform: scale(0.97);
+}
+.btn--primario {
+  background: var(--cor-primaria);
+  color: var(--branco);
+}
+.btn--primario:hover {
+  background: var(--cor-primaria-escura);
+}
+.btn--primario:disabled {
+  background: #c9b3a6;
+  cursor: not-allowed;
+}
+.btn--contorno {
+  border-color: var(--cor-texto);
+  color: var(--cor-texto);
+  background: transparent;
+}
+.btn--contorno:hover {
+  background: var(--cor-texto);
+  color: var(--cor-fundo);
+}
+.btn--grande {
+  min-height: 52px;
+  padding: 0.9rem 1.6rem;
+  font-size: 1rem;
+}
+.btn--largo {
+  width: 100%;
+}
+
+/* ---------- Borda em ondinhas, a mesma da logo ----------
+   Usada no fim de algumas seções: semicírculos da cor da
+   seção "pingam" sobre a seção seguinte. */
+.ondas {
+  position: relative;
+  --cor-onda: var(--cor-azul-claro);
+}
+.ondas::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -15px;
+  height: 16px;
+  z-index: 1;
+  pointer-events: none;
+  background: radial-gradient(circle at 50% 0, var(--cor-onda) 14px, transparent 14.5px) 0 0 / 30px 16px
+    repeat-x;
+}
+.ondas--rosa {
+  --cor-onda: var(--cor-rosa-claro);
+}
+
+/* ---------- Animações: estados iniciais só quando há JS e movimento ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  .js [data-seq],
+  .js .hero__foto {
+    opacity: 0;
+  }
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+/* ---------- Onda do clique (botão "Ver cardápio") ---------- */
+[data-ir-cardapio] {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+.onda-clique {
+  position: absolute;
+  z-index: -1;
+  border-radius: 50%;
+  background: var(--branco);
+  pointer-events: none;
+}
+.btn--contorno .onda-clique {
+  background: var(--cor-primaria);
+}

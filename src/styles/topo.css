@@ -1,0 +1,155 @@
+/* Header fixo: transparente no topo, ganha fundo e sombra ao rolar */
+.topo {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 50;
+  transition:
+    background-color 0.25s,
+    box-shadow 0.25s;
+}
+.topo.rolou {
+  background: rgb(253 251 242 / 0.94);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 6px 24px -12px rgb(113 68 46 / 0.35);
+}
+
+.topo__barra {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  height: var(--altura-topo);
+}
+
+.topo__marca img {
+  width: 66px;
+  height: 66px;
+}
+
+.topo__acoes {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.topo__sacola {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border: 2px solid var(--cor-texto);
+  border-radius: 50%;
+  background: var(--cor-fundo);
+}
+
+.contador {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: var(--cor-primaria);
+  color: var(--branco);
+  font-size: 0.75rem;
+  font-weight: 800;
+  line-height: 22px;
+  text-align: center;
+}
+
+.topo__whats {
+  display: none;
+}
+
+/* ---------- Menu ---------- */
+.topo__nav {
+  display: flex;
+  gap: 1.75rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+.topo__nav > a:not(.btn) {
+  text-decoration: none;
+  padding-block: 0.4rem;
+  background: linear-gradient(var(--cor-primaria), var(--cor-primaria)) 0 100% / 0 2px no-repeat;
+  transition: background-size 0.25s;
+}
+.topo__nav > a:not(.btn):hover {
+  background-size: 100% 2px;
+}
+
+.topo__hamburguer {
+  display: none;
+}
+
+/* celular: hambúrguer + menu suspenso */
+@media (max-width: 879px) {
+  .topo__hamburguer {
+    display: grid;
+    gap: 5px;
+    place-content: center;
+    width: 46px;
+    height: 46px;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+  }
+  .topo__hamburguer span {
+    display: block;
+    width: 22px;
+    height: 2px;
+    border-radius: 2px;
+    background: var(--cor-texto);
+    transition: transform 0.25s, opacity 0.2s;
+  }
+  .topo__hamburguer[aria-expanded='true'] span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+  .topo__hamburguer[aria-expanded='true'] span:nth-child(2) {
+    opacity: 0;
+  }
+  .topo__hamburguer[aria-expanded='true'] span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+
+  .topo__nav {
+    position: absolute;
+    top: var(--altura-topo);
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    gap: 0;
+    padding: 0.5rem 1.25rem 1.25rem;
+    background: var(--cor-fundo);
+    box-shadow: 0 16px 24px -16px rgb(113 68 46 / 0.35);
+    font-size: 1.1rem;
+    visibility: hidden;
+    opacity: 0;
+    transform: translateY(-8px);
+    transition: opacity 0.2s, transform 0.2s, visibility 0.2s;
+  }
+  .topo__nav.aberto {
+    visibility: visible;
+    opacity: 1;
+    transform: none;
+  }
+  .topo__nav > a:not(.btn) {
+    padding-block: 0.85rem;
+    border-bottom: 1px solid var(--cor-borda);
+    background: none;
+  }
+  .topo__whats-menu {
+    margin-top: 1rem;
+  }
+}
+
+@media (min-width: 880px) {
+  .topo__whats-menu {
+    display: none;
+  }
+  .topo__whats {
+    display: inline-flex;
+  }
+}
