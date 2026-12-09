@@ -367,6 +367,30 @@
   outline-offset: 2px;
 }
 
+/* No celular os cards ficam em uma coluna só, então não precisam ter a mesma altura:
+   nome e descrição aparecem inteiros (antes cortavam em 2 linhas com "…")
+   e a foto estica para acompanhar o texto, sem sobrar espaço vazio embaixo dela. */
+@media (max-width: 639px) {
+  .card__nome,
+  .card__desc {
+    display: block;
+    -webkit-line-clamp: unset;
+    overflow: visible;
+  }
+  .card__nome {
+    line-height: 1.25; /* as perninhas do g, p e j não encostam na linha de baixo */
+  }
+  .card__desc {
+    font-size: 0.85rem;
+    line-height: 1.45;
+  }
+  .card__foto {
+    aspect-ratio: auto;
+    height: 100%;
+    min-height: 10.625rem; /* 170 px, a mesma altura da moldura 4:5 */
+  }
+}
+
 @media (min-width: 640px) {
   .card__principal {
     --foto-w: 11rem; /* 176 × 220 px */

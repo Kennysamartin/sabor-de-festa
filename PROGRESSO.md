@@ -36,6 +36,7 @@ Revisar preços de combos, encomendas e bebidas.
 - "Nozes com doce de leite" renomeado para "Camafeu de nozes" (id e foto mantidos)
 - Preços dos pudins: Pudim de leite 12; Pudim com farofa crocante (paçoca) 14
 - "Sobre nós" com o texto real do usuário; a frase "Confeitaria artesanal com frescor e sofisticação" virou destaque (`.sobre__destaque`, itálico rosa escuro)
+- Corrigido: no celular (<640px) nome e descrição dos cards cortavam em 2 linhas com "…"; agora aparecem inteiros, a foto estica junto com o texto (mín. 170px) e o nome tem line-height 1.25 (`cardapio.css`). No computador nada mudou
 - Primeiro item do cardápio renomeado: "Bolo gelado tradicional" → "Bolo gelado de coco" → "Coco" (id `tradicional` e foto `bolo-gelado-tradicional.webp` mantidos)
 
 ## Em andamento / pendências
@@ -60,7 +61,7 @@ Revisar preços de combos, encomendas e bebidas.
 - Elemento marcante: borda em ondinhas da logo (selo do hero e divisórias `.ondas`)
 - `base: './'` no Vite; `imagem` aceita `/img/...` e o `cardapio.js` tira a barra e prefixa a base (funciona no GitHub Pages)
 - Produtos renomeados para casar com as fotos: Coco → Coco com doce de leite; Ninho com Morango → Ninho com frutas vermelhas; Ninho com Nutella → Ninho com chocolate (depois voltou a ser "Ninho com Nutella" a pedido do usuário)
-- Altura igual dos cards: a moldura 4:5 define a altura; nome e descrição cortados em 2 linhas
+- Altura igual dos cards só no computador (a moldura 4:5 define a altura; nome e descrição cortados em 2 linhas). No celular é uma coluna só, então o texto aparece inteiro
 - Foto "duo" (vertical) no "Sobre nós", no lugar da logo
 
 ## Histórico (últimas 5 sessões)
