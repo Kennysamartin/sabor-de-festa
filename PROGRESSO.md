@@ -6,7 +6,7 @@
 Site completo e testado, agora com as fotos reais dos 12 produtos (bolos gelados e pudins) e a foto de destaque no "Sobre nós". Falta conteúdo real: preços dos produtos novos, número do WhatsApp, Instagram e texto do "Sobre nós".
 
 ## Próximo passo
-Trocar o Instagram real em `src/config.js`; revisar preços de combos, encomendas e bebidas; texto do "Sobre nós".
+Revisar preços de combos, encomendas e bebidas; texto do "Sobre nós".
 
 ## Feito
 - Briefing do site criado em prompt-sabor-de-festa.md
@@ -39,7 +39,7 @@ Trocar o Instagram real em `src/config.js`; revisar preços de combos, encomenda
 
 ## Em andamento / pendências
 - `src/data/produtos.js`: combos, encomendas e bebidas com preços de exemplo
-- `src/config.js`: Instagram ainda de exemplo (WhatsApp real: (11) 93618-8214 → `5511936188214`)
+- `src/config.js`: dados reais (WhatsApp (11) 93618-8214 → `5511936188214`; Instagram `sabordefestaa__`)
 - `public/img/hero.webp` (selo do banner): foto Gemini do bolo de chocolate com colherada, 864×1152 (original `assets-originais/fotos/hero-selo-gemini.jpeg`). Resolvido o problema de resolução e origem da `images.jpg`
 - Dupla + refrigerante e encomendas para festa sem foto (mostram a logo apagada); cards com seletor de sabor são mais altos que os outros da mesma aba
 - `index.html`: texto do "Sobre nós" é provisório; logo tem erro "Sabor de **de** Festa"
