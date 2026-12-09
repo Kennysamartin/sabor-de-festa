@@ -6,7 +6,7 @@
 Site completo e testado, agora com as fotos reais dos 12 produtos (bolos gelados e pudins) e a foto de destaque no "Sobre nós". Falta conteúdo real: preços dos produtos novos, número do WhatsApp, Instagram e texto do "Sobre nós".
 
 ## Próximo passo
-Revisar preços de combos, encomendas e bebidas; texto do "Sobre nós".
+Revisar preços de combos, encomendas e bebidas.
 
 ## Feito
 - Briefing do site criado em prompt-sabor-de-festa.md
@@ -35,6 +35,7 @@ Revisar preços de combos, encomendas e bebidas; texto do "Sobre nós".
 - "Floresta negra" renomeado para "Fatia perfeita Floresta Negra" (id e foto mantidos)
 - "Nozes com doce de leite" renomeado para "Camafeu de nozes" (id e foto mantidos)
 - Preços dos pudins: Pudim de leite 12; Pudim com farofa crocante (paçoca) 14
+- "Sobre nós" com o texto real do usuário; a frase "Confeitaria artesanal com frescor e sofisticação" virou destaque (`.sobre__destaque`, itálico rosa escuro)
 - Primeiro item do cardápio renomeado: "Bolo gelado tradicional" → "Bolo gelado de coco" → "Coco" (id `tradicional` e foto `bolo-gelado-tradicional.webp` mantidos)
 
 ## Em andamento / pendências
@@ -42,7 +43,7 @@ Revisar preços de combos, encomendas e bebidas; texto do "Sobre nós".
 - `src/config.js`: dados reais (WhatsApp (11) 93618-8214 → `5511936188214`; Instagram `sabordefestaa__`)
 - `public/img/hero.webp` (selo do banner): foto Gemini do bolo de chocolate com colherada, 864×1152 (original `assets-originais/fotos/hero-selo-gemini.jpeg`). Resolvido o problema de resolução e origem da `images.jpg`
 - Dupla + refrigerante e encomendas para festa sem foto (mostram a logo apagada); cards com seletor de sabor são mais altos que os outros da mesma aba
-- `index.html`: texto do "Sobre nós" é provisório; logo tem erro "Sabor de **de** Festa"
+- `index.html`: logo tem erro "Sabor de **de** Festa"
 - Duplicados para apagar: `.claude/skills/remover-fundo/{CLAUDE.md,PROGRESSO.md,salvar.md}` e `.claude/skills/prompt-sabor-de-festa.md`
 - Git: repositório público https://github.com/Kennysamartin/sabor-de-festa (branch main). Publicação: `.github/workflows/deploy.yml` (GitHub Pages, a cada push na main) → no ar em https://kennysamartin.github.io/sabor-de-festa/ (testado 09/12: sem 404 nem erros)
 

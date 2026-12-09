@@ -78,6 +78,15 @@
   max-width: 60ch;
   font-size: 1.05rem;
 }
+/* frase de abertura logo abaixo do título */
+.sobre p.sobre__destaque {
+  margin-top: 0.5rem;
+  font-family: var(--fonte-titulo);
+  font-size: clamp(1.3rem, 1.1rem + 0.8vw, 1.6rem);
+  font-style: italic;
+  line-height: 1.3;
+  color: var(--cor-primaria-escura);
+}
 @media (min-width: 880px) {
   .sobre__grade {
     grid-template-columns: 300px 1fr;
